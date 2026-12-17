@@ -16,7 +16,7 @@ Ini merupakan versi windows dari aplikasi yang sama dengan versi linux.
 
 *A desktop application for note-taking and journaling in projects, assignments, or diaries. For those of you who consider documentation to be a key and orderliness is a priority.*
 
-*Orphan assets files detection, journals and notes are saved on markdown files. Export the note or journal to PDF or HTML (available since v1.3.0).*
+*Orphan assets files detection, journals and notes are saved on markdown files. Export the note or journal to PDF or HTML (available since v1.3.0). Graph View (Available since v1.4.0).*
 
 *This is a windows app with the same features like the linux version. Tested well on windows 11.*
 
@@ -28,6 +28,6 @@ Ini merupakan versi windows dari aplikasi yang sama dengan versi linux.
 
 
 ## Download Link
-Latest Version 1.3.0:
-- Download Page - **[https://github.com/mrc24tx/JurnalTX-Windows-Version/releases/tag/v1.3.0](https://github.com/mrc24tx/JurnalTX_Windows_Version/releases/tag/v1.3.0)**.
+Latest Version 1.4.0:
+- Download Page - **[https://github.com/mrc24tx/JurnalTX-Windows-Version/releases/tag/v1.4.0](https://github.com/mrc24tx/JurnalTX_Windows_Version/releases/tag/v1.4.0)**.
 
