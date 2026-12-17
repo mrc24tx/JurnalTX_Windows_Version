@@ -22,6 +22,24 @@ Ini merupakan versi windows dari aplikasi yang sama dengan versi linux.
 
 ---
 
+## Snapshots
+
+Journal View:
+
+![Journal View](snapshots/journal.png)
+
+
+Note View:
+
+![Note View](snapshots/note.png)
+
+
+Graph View:
+
+![graphview_page](snapshots/graphview_page.png)
+
+---
+
 ## Fitur / Features
 - Read -- **[JurnalTX Windows Version ENGLISH WIKI](https://github.com/mrc24tx/JurnalTX_Windows_Version/wiki)**.
 - Baca -- **[JurnalTX Versi Windows INDONESIAN WIKI](https://github.com/mrc24tx/JurnalTX_Windows_Version/wiki/Beranda)**.
